@@ -1,0 +1,10 @@
+# Challenge #62: ML Summer School 2026 (Amazon) - Week 1 Dependencies
+#
+# Note: baseline_assessment.py and the Day 3 / Day 4 exercise scripts use ONLY
+# the Python standard library and run without installing any external packages.
+#
+# Install Jupyter Notebook using the command below to run notebooks/week1_practice.ipynb:
+#   pip install -r requirements.txt
+
+notebook>=7.0.0
+ipykernel>=6.0.0
