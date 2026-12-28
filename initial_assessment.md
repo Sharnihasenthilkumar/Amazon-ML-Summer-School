@@ -3,8 +3,10 @@
 **Challenge:** Challenge #62 – ML Summer School 2026 (Amazon)  
 **Domain:** Domain 1 – AI & Data Intelligence  
 **Week:** Week 1  
-**Student Name:** `[Enter your full name]`  
-**Date Completed:** `[YYYY-MM-DD]`
+**Student Name:** Sharniha S  
+**Register Number:** 7376252AL214  
+**Department / Year:** B.Tech Artificial Intelligence and Machine Learning, 2nd Year  
+**Date Completed:** 2026-12-28
 
 ---
 
@@ -39,23 +41,23 @@ Rate your confidence from **1** (Completely new / unsure) to **5** (Very confide
 
 | Topic Area | Initial Confidence (1–5) | Notes / What Feels Difficult |
 |---|---|---|
-| Python Programming Basics | `[ / 5]` | `[Write a short note]` |
-| Variables and Data Types | `[ / 5]` | `[Write a short note]` |
-| Conditions and Loops | `[ / 5]` | `[Write a short note]` |
-| Logical Thinking | `[ / 5]` | `[Write a short note]` |
-| Basic Data Literacy and Datasets | `[ / 5]` | `[Write a short note]` |
-| Using Terminal / CLI | `[ / 5]` | `[Write a short note]` |
-| Using Git and GitHub | `[ / 5]` | `[Write a short note]` |
-| Using Jupyter Notebook | `[ / 5]` | `[Write a short note]` |
+| Python Programming Basics | 4 / 5 | Comfortable with `print()`, comments, and basic built-in functions like `len()` |
+| Variables and Data Types | 4 / 5 | Familiar with `int`, `float`, `str`, `bool`, and type conversion (`int()`, `float()`) |
+| Conditions and Loops | 4 / 5 | Understand `if`/`elif`/`else`, `for` with `range()`, and `while` loops |
+| Logical Thinking | 4 / 5 | Comfortable with number patterns, Boolean logic, and operator precedence |
+| Basic Data Literacy and Datasets | 3 / 5 | Understand rows vs. columns and categorical data; want more practice with real datasets and missing values |
+| Using Terminal / CLI | 3 / 5 | Learning to run Python scripts and Git commands from PowerShell |
+| Using Git and GitHub | 3 / 5 | Practicing `git init`, `add`, `commit`, `remote`, and `push` |
+| Using Jupyter Notebook | 3 / 5 | Getting comfortable running cells and combining Markdown with Python code |
 
 ---
 
 ## 4. Prior Knowledge Snapshot
 
-- **Prior programming experience:** `[e.g., First-year C/Java/None]`
-- **Topics I already know well:** `[List topics]`
-- **Topics I want to strengthen in Week 1–2:** `[List topics]`
-- **Personal learning goal for Week 1:** `[Write 1–2 sentences]`
+- **Prior programming experience:** 2nd Year B.Tech AI & ML undergraduate with foundational Python and programming coursework.
+- **Topics I already know well:** Basic Python syntax, variables, data types, conditionals, and loops.
+- **Topics I want to strengthen in Week 1–2:** Data literacy, handling missing values in datasets, Jupyter Notebook workflows, and Git/GitHub publishing.
+- **Personal learning goal for Week 1:** Establish a clean Python/Git/Jupyter workflow, complete all Day 1–5 exercises, and publish my baseline results to GitHub.
 
 ---
 

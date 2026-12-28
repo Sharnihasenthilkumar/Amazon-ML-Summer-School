@@ -1,6 +1,6 @@
 # Weekly Student Progress Report — Week 1
 
-> **Note:** Replace all bracketed `[placeholder]` fields with your genuine personal details, dates, assessment results, and screenshots before submission.
+> **Note:** Add your 3 screenshot files in `reports/screenshots/` and uncomment the image links in Section 3 before final submission.
 
 ---
 
@@ -8,14 +8,14 @@
 
 | Field | Details |
 |---|---|
-| **Week Number** | Week 1 |
-| **Week Starting Date** | `[YYYY-MM-DD]` |
-| **Week Ending Date** | `[YYYY-MM-DD]` |
-| **Submission Date** | `[YYYY-MM-DD]` |
-| **Student Name** | `[Enter Full Name]` |
-| **Register Number** | `[Enter University Register Number]` |
-| **Department, Year & Section** | `[e.g., B.E. CSE, II Year, Section A]` |
-| **GitHub Repository URL** | `[https://github.com/<your-username>/Amazon-ML-Summer-School]` |
+| **Week Number** | 1 |
+| **Week Starting Date** | 20 December 2026 |
+| **Week Ending Date** | 26 December 2026 |
+| **Submission Date** | 28 December 2026 |
+| **Student Name** | Sharniha S |
+| **Register Number** | 7376252AL214 |
+| **Department, Year & Section** | B.Tech Artificial Intelligence and Machine Learning, 2nd Year |
+| **GitHub Repository URL** | https://github.com/Sharnihasenthilkumar/Amazon-ML-Summer-School |
 
 ---
 
@@ -31,11 +31,11 @@ A structured learning challenge under Domain 1 (AI & Data Intelligence) aimed at
 
 | Day | Planned Task | Current Status |
 |---|---|---|
-| **Day 1** | Complete baseline assessment in Python, logic, and basic data literacy (`baseline_assessment.py`). | `[Pending / Completed on YYYY-MM-DD]` |
-| **Day 2** | Environment setup: verify Python & Git installations; install Jupyter Notebook. | `[Python & Git verified locally; Jupyter install Pending / Completed]` |
-| **Day 3** | Practice variables, data types (`int`, `float`, `str`, `bool`), type conversion, `input()`, `print()`, and arithmetic operators (`exercises/day3_variables.py`). | `[Pending / Completed on YYYY-MM-DD]` |
-| **Day 4** | Complete 5 conditional and loop exercises: sign check, even/odd, largest of three, sum `1` to `N`, and multiplication table (`exercises/day4_conditions_loops.py`). | `[Pending / Completed on YYYY-MM-DD]` |
-| **Day 5** | Create public GitHub repository, push Week 1 files, and record genuine baseline results in `baseline_results.md` and `results/baseline_result.json`. | `[Pending / Completed on YYYY-MM-DD]` |
+| **Day 1** | Complete baseline assessment in Python, logic, and basic data literacy (`baseline_assessment.py`). | Completed on 2026-12-28 (`15/15`, `100.00%`) |
+| **Day 2** | Environment setup: verify Python & Git installations; install Jupyter Notebook. | Python 3.13.7 & Git 2.55.0 verified locally |
+| **Day 3** | Practice variables, data types (`int`, `float`, `str`, `bool`), type conversion, `input()`, `print()`, and arithmetic operators (`exercises/day3_variables.py`). | Completed |
+| **Day 4** | Complete 5 conditional and loop exercises: sign check, even/odd, largest of three, sum `1` to `N`, and multiplication table (`exercises/day4_conditions_loops.py`). | Completed |
+| **Day 5** | Create public GitHub repository, push Week 1 files, and record genuine baseline results in `baseline_results.md` and `results/baseline_result.json`. | Completed (`https://github.com/Sharnihasenthilkumar/Amazon-ML-Summer-School`) |
 
 ### Tools / Technologies Used
 - **Python 3** (standard library)
@@ -43,7 +43,7 @@ A structured learning challenge under Domain 1 (AI & Data Intelligence) aimed at
 - **Git & GitHub**
 - **JSON** (structured baseline assessment output)
 - **Markdown** (technical documentation and progress report)
-- **Code Editor / Terminal:** `[e.g., VS Code, Windows PowerShell]`
+- **Code Editor / Terminal:** VS Code / Windows PowerShell
 
 ### Output / Progress Achieved
 - Project repository scaffolded locally with organized folders (`notebooks/`, `exercises/`, `results/`, `reports/`).
@@ -51,17 +51,17 @@ A structured learning challenge under Domain 1 (AI & Data Intelligence) aimed at
 - Created Day 3 exercise script (`exercises/day3_variables.py`) and Day 4 menu-driven exercise script (`exercises/day4_conditions_loops.py`).
 - Created beginner-friendly Jupyter notebook (`notebooks/week1_practice.ipynb`) with Markdown explanations and executed code cells.
 - Prepared documentation (`README.md`, `initial_assessment.md`, `baseline_results.md`) and `.gitignore`.
-- **Actual Baseline Assessment Score:** `[Pending — e.g., __/15 (__%) after running baseline_assessment.py]`
-- **GitHub Repository Published:** `[Pending — update after pushing to main]`
+- **Actual Baseline Assessment Score:** `15/15` (`100.00%` — `Strong Baseline`, recorded in `results/baseline_result.json` on `2026-12-28 23:32:14`)
+- **GitHub Repository Published:** https://github.com/Sharnihasenthilkumar/Amazon-ML-Summer-School
 
 ### Challenges Faced / Learning Gained
-- **Challenges faced:** `[Describe any real setup, syntax, or Git challenge you personally encountered — e.g., installing Jupyter, handling invalid input(), or configuring Git credentials.]`
-- **Learning gained:** `[Summarize what you personally learned this week across Python basics, conditionals/loops, data literacy, and Git workflows.]`
+- **Challenges faced:** Configuring the GitHub remote URL properly (replacing placeholder syntax with the actual GitHub username) and ensuring clean input validation in interactive Python CLI scripts.
+- **Learning gained:** Strengthened foundational Python syntax (`int`, `float`, `str`, `bool`, type conversion, `if`/`elif`/`else`, `for`/`while` loops), basic data literacy concepts (rows/columns, categorical data, missing values), and Git/GitHub version control workflows.
 
 ### Next Week's Planned Work (Week 2)
-- `[Confirm Week 2 syllabus items — e.g., Python lists, tuples, dictionaries, sets, and functions.]`
-- `[Revise weaker sections identified in results/baseline_result.json.]`
-- `[Begin introductory data handling with NumPy / Pandas if scheduled for Week 2.]`
+- Practice Python data structures (lists, tuples, dictionaries, sets) and functions.
+- Explore tabular datasets and handling missing values using Python and Jupyter Notebook.
+- Begin introductory NumPy and Pandas exercises for Week 2.
 
 ---
 
@@ -97,8 +97,8 @@ Save genuine screenshots inside `reports/screenshots/` and embed them below befo
 
 ## 4. Student Declaration
 
-I, **`[Enter Full Name]`** (Register Number: **`[Enter Register Number]`**), hereby declare that the work presented in this Week 1 progress report for **Challenge #62: ML Summer School 2026 (Amazon)** under **Domain 1 – AI & Data Intelligence** is genuine and accurately reflects my own learning progress, baseline assessment attempt, completed exercises, and repository evidence. No scores, dates, outputs, or screenshots have been fabricated or misrepresented.
+I, **Sharniha S** (Register Number: **7376252AL214**), hereby declare that the work presented in this Week 1 progress report for **Challenge #62: ML Summer School 2026 (Amazon)** under **Domain 1 – AI & Data Intelligence** is genuine and accurately reflects my own learning progress, baseline assessment attempt, completed exercises, and repository evidence. No scores, dates, outputs, or screenshots have been fabricated or misrepresented.
 
-- **Student Signature:** `[Signature / Typed Name]`
-- **Date:** `[YYYY-MM-DD]`
+- **Student Signature:** Sharniha S
+- **Date:** 28 December 2026
 - **Place:** `[City]`

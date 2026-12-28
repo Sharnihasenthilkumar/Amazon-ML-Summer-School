@@ -1,0 +1,318 @@
+{
+  "challenge": "Challenge #62: ML Summer School 2026 (Amazon)",
+  "domain": "Domain 1 - AI & Data Intelligence",
+  "week": "Week 1",
+  "student_name": "Sharniha S",
+  "assessment_date": "2026-12-28 23:32:14",
+  "total_questions": 15,
+  "correct_answers": 15,
+  "incorrect_answers": 0,
+  "score": 15,
+  "score_display": "15/15",
+  "percentage": 100.0,
+  "performance_level": "Strong Baseline",
+  "section_wise_performance": {
+    "Python Programming Basics": {
+      "correct": 3,
+      "incorrect": 0,
+      "total": 3,
+      "percentage": 100.0
+    },
+    "Variables and Data Types": {
+      "correct": 3,
+      "incorrect": 0,
+      "total": 3,
+      "percentage": 100.0
+    },
+    "Conditions and Loops": {
+      "correct": 3,
+      "incorrect": 0,
+      "total": 3,
+      "percentage": 100.0
+    },
+    "Logical Thinking": {
+      "correct": 3,
+      "incorrect": 0,
+      "total": 3,
+      "percentage": 100.0
+    },
+    "Basic Data Literacy and Datasets": {
+      "correct": 3,
+      "incorrect": 0,
+      "total": 3,
+      "percentage": 100.0
+    }
+  },
+  "question_wise_results": [
+    {
+      "question_number": 1,
+      "section": "Python Programming Basics",
+      "difficulty": "Easy",
+      "question": "Which built-in function is used to display output on the screen in Python?",
+      "options": {
+        "A": "echo()",
+        "B": "print()",
+        "C": "display()",
+        "D": "output()"
+      },
+      "student_answer": "B",
+      "student_answer_text": "print()",
+      "correct_answer": "B",
+      "correct_answer_text": "print()",
+      "is_correct": true,
+      "explanation": "Python uses print() to display text, numbers, or variable values in the terminal. echo() is used in shell scripting, while display() and output() are not built-in Python functions."
+    },
+    {
+      "question_number": 2,
+      "section": "Python Programming Basics",
+      "difficulty": "Easy",
+      "question": "Which symbol starts a single-line comment in Python?",
+      "options": {
+        "A": "//",
+        "B": "/*",
+        "C": "#",
+        "D": "--"
+      },
+      "student_answer": "C",
+      "student_answer_text": "#",
+      "correct_answer": "C",
+      "correct_answer_text": "#",
+      "is_correct": true,
+      "explanation": "In Python, everything after '#' on a line is ignored by the interpreter and treated as a comment. '//' and '/*' are used in languages like C/Java/JavaScript, and '--' is used in SQL."
+    },
+    {
+      "question_number": 3,
+      "section": "Python Programming Basics",
+      "difficulty": "Moderate",
+      "question": "What will be printed by the code: print(len(\"Amazon ML\"))?",
+      "options": {
+        "A": "7",
+        "B": "8",
+        "C": "9",
+        "D": "10"
+      },
+      "student_answer": "C",
+      "student_answer_text": "9",
+      "correct_answer": "C",
+      "correct_answer_text": "9",
+      "is_correct": true,
+      "explanation": "len() counts every character in a string, including spaces. \"Amazon\" has 6 characters, the space is 1 character, and \"ML\" has 2 characters: 6 + 1 + 2 = 9."
+    },
+    {
+      "question_number": 4,
+      "section": "Variables and Data Types",
+      "difficulty": "Easy",
+      "question": "Which of the following is a valid variable name in Python?",
+      "options": {
+        "A": "2nd_score",
+        "B": "student-name",
+        "C": "student_name",
+        "D": "class"
+      },
+      "student_answer": "C",
+      "student_answer_text": "student_name",
+      "correct_answer": "C",
+      "correct_answer_text": "student_name",
+      "is_correct": true,
+      "explanation": "Variable names can contain letters, digits, and underscores, cannot start with a digit, cannot contain hyphens, and cannot be reserved Python keywords like 'class'. Therefore, 'student_name' is valid."
+    },
+    {
+      "question_number": 5,
+      "section": "Variables and Data Types",
+      "difficulty": "Easy",
+      "question": "What is the data type of the value 3.14 in Python?",
+      "options": {
+        "A": "int",
+        "B": "float",
+        "C": "str",
+        "D": "bool"
+      },
+      "student_answer": "B",
+      "student_answer_text": "float",
+      "correct_answer": "B",
+      "correct_answer_text": "float",
+      "is_correct": true,
+      "explanation": "Numbers with a decimal point are stored as floating-point numbers ('float') in Python. Whole numbers are 'int', text is 'str', and True/False values are 'bool'."
+    },
+    {
+      "question_number": 6,
+      "section": "Variables and Data Types",
+      "difficulty": "Moderate",
+      "question": "What is the result of the expression int(\"42\") + 8?",
+      "options": {
+        "A": "\"428\"",
+        "B": "TypeError",
+        "C": "50",
+        "D": "42"
+      },
+      "student_answer": "C",
+      "student_answer_text": "50",
+      "correct_answer": "C",
+      "correct_answer_text": "50",
+      "is_correct": true,
+      "explanation": "int(\"42\") converts the string \"42\" into the integer 42. Adding 8 gives 42 + 8 = 50. Without int(), Python would raise a TypeError."
+    },
+    {
+      "question_number": 7,
+      "section": "Conditions and Loops",
+      "difficulty": "Easy",
+      "question": "Which keyword checks another condition if the previous 'if' condition is False?",
+      "options": {
+        "A": "elseif",
+        "B": "elif",
+        "C": "otherwise",
+        "D": "case"
+      },
+      "student_answer": "B",
+      "student_answer_text": "elif",
+      "correct_answer": "B",
+      "correct_answer_text": "elif",
+      "is_correct": true,
+      "explanation": "Python uses 'elif' (short for 'else if') to check additional conditions in an if-elif-else chain. 'elseif' is not valid Python syntax."
+    },
+    {
+      "question_number": 8,
+      "section": "Conditions and Loops",
+      "difficulty": "Moderate",
+      "question": "How many times will the loop `for i in range(1, 5):` run?",
+      "options": {
+        "A": "3",
+        "B": "4",
+        "C": "5",
+        "D": "6"
+      },
+      "student_answer": "B",
+      "student_answer_text": "4",
+      "correct_answer": "B",
+      "correct_answer_text": "4",
+      "is_correct": true,
+      "explanation": "range(start, stop) includes 'start' and stops BEFORE 'stop'. So range(1, 5) produces the numbers 1, 2, 3, and 4 — a total of 4 iterations."
+    },
+    {
+      "question_number": 9,
+      "section": "Conditions and Loops",
+      "difficulty": "Moderate",
+      "question": "Which keyword immediately stops a loop before all iterations finish?",
+      "options": {
+        "A": "stop",
+        "B": "exit",
+        "C": "continue",
+        "D": "break"
+      },
+      "student_answer": "D",
+      "student_answer_text": "break",
+      "correct_answer": "D",
+      "correct_answer_text": "break",
+      "is_correct": true,
+      "explanation": "'break' exits the loop immediately. 'continue' only skips the rest of the current iteration and moves to the next one."
+    },
+    {
+      "question_number": 10,
+      "section": "Logical Thinking",
+      "difficulty": "Easy",
+      "question": "Find the next number in the pattern: 2, 4, 8, 16, ?",
+      "options": {
+        "A": "20",
+        "B": "24",
+        "C": "30",
+        "D": "32"
+      },
+      "student_answer": "D",
+      "student_answer_text": "32",
+      "correct_answer": "D",
+      "correct_answer_text": "32",
+      "is_correct": true,
+      "explanation": "Each number is multiplied by 2 to get the next number: 2 x 2 = 4, 4 x 2 = 8, 8 x 2 = 16, and 16 x 2 = 32."
+    },
+    {
+      "question_number": 11,
+      "section": "Logical Thinking",
+      "difficulty": "Moderate",
+      "question": "If is_rainy = True and has_umbrella = False, what is `is_rainy and not has_umbrella`?",
+      "options": {
+        "A": "True",
+        "B": "False",
+        "C": "None",
+        "D": "Error"
+      },
+      "student_answer": "A",
+      "student_answer_text": "True",
+      "correct_answer": "A",
+      "correct_answer_text": "True",
+      "is_correct": true,
+      "explanation": "First, 'not has_umbrella' flips False to True. Then 'True and True' evaluates to True (you are caught in the rain without an umbrella)."
+    },
+    {
+      "question_number": 12,
+      "section": "Logical Thinking",
+      "difficulty": "Moderate",
+      "question": "Which expression correctly calculates the average of three numbers a, b, and c?",
+      "options": {
+        "A": "a + b + c / 3",
+        "B": "(a + b + c) / 3",
+        "C": "a + (b + c) / 3",
+        "D": "(a + b + c) * 3"
+      },
+      "student_answer": "B",
+      "student_answer_text": "(a + b + c) / 3",
+      "correct_answer": "B",
+      "correct_answer_text": "(a + b + c) / 3",
+      "is_correct": true,
+      "explanation": "Because division has higher precedence than addition, 'a + b + c / 3' divides only c by 3. Parentheses in '(a + b + c) / 3' ensure all three numbers are added first."
+    },
+    {
+      "question_number": 13,
+      "section": "Basic Data Literacy and Datasets",
+      "difficulty": "Easy",
+      "question": "In a structured table or CSV dataset, what does each row usually represent?",
+      "options": {
+        "A": "A column header",
+        "B": "A single record or observation",
+        "C": "The file format",
+        "D": "A Python function"
+      },
+      "student_answer": "B",
+      "student_answer_text": "A single record or observation",
+      "correct_answer": "B",
+      "correct_answer_text": "A single record or observation",
+      "is_correct": true,
+      "explanation": "In a dataset table, each row represents one record/observation (for example, one student or one order), while each column represents a feature/attribute (such as age, score, or city)."
+    },
+    {
+      "question_number": 14,
+      "section": "Basic Data Literacy and Datasets",
+      "difficulty": "Easy",
+      "question": "Which of the following is an example of categorical data?",
+      "options": {
+        "A": "Height in centimeters (168.5)",
+        "B": "Temperature in Celsius (31.2)",
+        "C": "City name (Chennai, Delhi, Mumbai)",
+        "D": "Exam score out of 100 (87)"
+      },
+      "student_answer": "C",
+      "student_answer_text": "City name (Chennai, Delhi, Mumbai)",
+      "correct_answer": "C",
+      "correct_answer_text": "City name (Chennai, Delhi, Mumbai)",
+      "is_correct": true,
+      "explanation": "Categorical data consists of labels or groups rather than numerical measurements. City names group records into categories, whereas height, temperature, and exam score are numerical."
+    },
+    {
+      "question_number": 15,
+      "section": "Basic Data Literacy and Datasets",
+      "difficulty": "Moderate",
+      "question": "A dataset column contains blank (missing) values. What is the best first step before building an ML model?",
+      "options": {
+        "A": "Ignore them and never inspect the data",
+        "B": "Randomly change every column name",
+        "C": "Inspect and handle the missing values (e.g., fill or remove them)",
+        "D": "Convert the entire dataset into comments"
+      },
+      "student_answer": "C",
+      "student_answer_text": "Inspect and handle the missing values (e.g., fill or remove them)",
+      "correct_answer": "C",
+      "correct_answer_text": "Inspect and handle the missing values (e.g., fill or remove them)",
+      "is_correct": true,
+      "explanation": "Most machine learning algorithms cannot handle missing values directly, and ignoring them can cause errors or biased predictions. Always inspect how many values are missing and decide whether to fill (impute) or drop them."
+    }
+  ]
+}
